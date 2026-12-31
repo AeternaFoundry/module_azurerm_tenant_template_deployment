@@ -38,7 +38,7 @@ EOT
         can(regex("^([a-zA-Z0-9-._\\(\\)]){1,}?$", v.name))
       )
     ])
-    error_message = "[from validate.TemplateDeploymentName: must match ^([a-zA-Z0-9-._\\(\\)]){1,}?$]"
+    error_message = "may only contain alphanumeric characters, dashes, full-stops and underscores"
   }
   validation {
     condition = alltrue([
